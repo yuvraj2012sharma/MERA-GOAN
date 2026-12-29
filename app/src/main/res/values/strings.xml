@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Mera Gaon</string>
+    <string name="hero_content_desc">Sunlit 1990s rural Indian village road at golden hour</string>
+    <string name="title_hindi">मेरा गाँव</string>
+    <string name="title_subtitle">1994 • ग्रामीण भारत जीवन सिमुलेशन</string>
+    <string name="title_play">गाँव में प्रवेश करें</string>
+    <string name="title_play_en">Enter Village</string>
+    <string name="title_continue">सफ़र जारी रखें</string>
+</resources>

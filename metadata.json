@@ -1,0 +1,6 @@
+{
+  "name": "Mera Gaon",
+  "description": "Explore a peaceful 1990s rural Indian village in 3D with enterable houses, schools, vehicles, farm tasks, dynamic weather, day/night cycle, and Hindi conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
